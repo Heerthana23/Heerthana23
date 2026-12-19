@@ -202,4 +202,4 @@ Collaborated on student initiatives, team-based design challenges, and interacti
 
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=8B5CF6\&height=120\&section=footer)" alt="Purple profile footer"/>
-\</p> add here my new project and give code
+\</p>
