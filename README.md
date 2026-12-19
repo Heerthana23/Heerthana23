@@ -1,205 +1,118 @@
-\# Hey there, I'm Heerthana Udayakumar 👋
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Fourth-Year+IT+Undergraduate;Frontend+Developer+%7C+UI%2FUX+Designer;Networking+%26+Mobile+Computing;Machine+Learning+%26+Data+Analytics;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=700\&lines=Fourth-Year+IT+Undergraduate;Frontend+Developer+%7C+UI%2FUX+Designer;Networking+%26+Mobile+Computing;Machine+Learning+%26+Data+Analytics;Building+Projects+and+Learning+Every+Day)" alt="Animated introduction" />
-\</p>
+# Hey there, I'm Heerthana Udayakumar 👋
 
-\<p align="center">
-&#x20; 🎓 Fourth-Year IT Undergraduate \&nbsp;|\&nbsp; 🇱🇰 Sri Lanka
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Fourth-Year+IT+Undergraduate;Full-Stack+Developer+Enthusiast;Networking+%26+Mobile+Computing;Building+AI-Powered+Applications" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Heerthana23](https://github.com/Heerthana23)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Heerthana23-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Heerthana23-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-General%20IT%20Internship-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Focus-General%20IT%20Internship-8B5CF6?style=for-the-badge)" alt="General IT Internship"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Heerthana23&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
+</p>
 
-\---
+---
 
-\## 👩‍💻 About Me
+## 🚀 About Me
 
-I'm a fourth-year Bachelor of Information Technology (Hons) undergraduate specializing in \*\*Networking and Mobile Computing\*\* at Horizon Campus, Sri Lanka.
+- 🎓 Fourth-year BSc (Hons) Information Technology undergraduate at Horizon Campus.
+- 💻 Interested in Full-Stack Development, AI, Networking and Cybersecurity.
+- 🌱 Always learning and building practical projects.
+- 🤖 Exploring AI-powered applications and modern web technologies.
 
-\- 🌱 Improving my skills in frontend development, software engineering, and machine learning.
-\- 🎨 Interested in UI/UX design and building user-friendly digital experiences.
-\- 🤖 Exploring machine learning, data analytics, and intelligent systems.
-\- 🔌 Experienced with API integration, databases, Git, Docker, and IoT projects.
-\- 🌐 Exploring networking concepts, mobile app development, and cybersecurity.
-\- 🤝 Enjoy collaborating on team projects and learning new technologies.
-\- 🎯 Seeking opportunities in software development and general IT to gain practical industry experience.
+---
 
-\---
+## 💡 Featured Projects
 
-\## 🛠️ Technical Skills
+### 🤖 CareerPilot AI
+An AI-powered career assistant that helps users explore career opportunities, manage job applications, and receive career guidance.
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css,react,mysql,git,github,docker,figma,arduino,vscode&perline=6](https://skillicons.dev/icons?i=python,js,html,css,react,mysql,git,github,docker,figma,arduino,vscode\&perline=6)" alt="Technical skills"/>
-\</p>
+- **Frontend:** React.js, Vite
+- **Backend:** Python, FastAPI
+- **AI:** Groq API
+- **Deployment:** Vercel
 
-\*\*Programming:\*\* Python, JavaScript, HTML, CSS, SQL
+🔗 [Live Demo](https://careerpilot-ai-gamma-flax.vercel.app/) | [Source Code](https://github.com/Heerthana23/careerpilot-ai)
 
-\*\*Web Development:\*\* Responsive Web Design, Frontend Development, React.js, API Integration
+### 🛡️ Fraud Detection System
+Machine learning application for identifying potentially fraudulent financial transactions.
 
-\*\*Machine Learning & Data Analytics:\*\* Python, XGBoost, Streamlit, Data Preprocessing, Classification Fundamentals
+- Python, XGBoost, Streamlit
 
-\*\*Databases:\*\* MySQL, Database Fundamentals
+🔗 [Live Demo](https://fraud-detection-system-dy2nznszmbpkrethvfjm4r.streamlit.app/)
 
-\*\*Tools:\*\* Git, GitHub, Docker, Figma, VS Code
+### 💰 Spendify
+Expense management application with REST API integration.
 
-\*\*Networking & IoT:\*\* Networking Fundamentals, Arduino, Bluetooth Communication, Sensors
+- React, Docker, GitHub Actions
 
-\---
+🔗 [Source Code](https://github.com/Rashadha24/spendify-devops-project)
 
-\## 🚀 Featured Projects
+### 🌍 Explore Sri Lanka
+A web application showcasing travel destinations and experiences in Sri Lanka.
 
-\### 🤖 Fraud Detection System — Machine Learning Dashboard
+🔗 [Live Demo](https://my-project-psi-drab-34.vercel.app/)
 
-A machine learning-based fraud detection application developed to identify potentially fraudulent financial transactions.
+### 🚘 SafeRide-LK
+UI/UX design concept focused on safer transportation.
 
-\- Developed a fraud detection model using \*\*XGBoost\*\*.
-\- Worked with the PaySim financial transaction dataset.
-\- Performed data filtering and preprocessing for model development.
-\- Built an interactive dashboard using \*\*Streamlit\*\*.
-\- Integrated the trained machine learning model (\`xgb.pkl\`) into the application.
-\- Focused on identifying suspicious transactions and presenting prediction results through an interactive interface.
+### 🌧️ RainShield IoT
+IoT-based weather monitoring and rain alert project.
 
-\*\*Dataset Overview:\*\*
-\- Processed transactions: 39,315
-\- Fraudulent transactions: 116
-\- Fraud percentage: 0.2951%
+### 🏦 Bank Customer Management System
+Object-oriented programming project for managing customer information and banking operations.
 
-\*\*Technologies:\*\* Python, XGBoost, Streamlit, Pandas, Machine Learning
+---
 
-🚀 \*\*[View Live Application](https://fraud-detection-system-dy2nznszmbpkrethvfjm4r.streamlit.app/)\*\*
+## 🛠️ Tech Stack
 
-\---
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,vite,fastapi,mysql,postgres,docker,git,github,figma&perline=7" alt="Tech stack" />
+</p>
 
-\### 💰 Spendify — Automated Expense Management System
+---
 
-\- Contributed as a Frontend Developer to a team-based expense management application.
-\- Implemented login functionality, form validation, and API integration.
-\- Used Docker and Git/GitHub for development and collaboration.
+## 📊 GitHub Statistics
 
-\*\*Technologies:\*\* HTML, CSS, JavaScript, APIs, Git, Docker
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Heerthana23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heerthana23&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-\*\*[View Project Repository](https://github.com/Rashadha24/spendify-devops-project)\*\*
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Heerthana23&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-\---
+---
 
-\### 🛵 SafeRide-LK — Mobile App Prototype
+## 🐍 Contribution Animation
 
-\- Designed a mobile application prototype focused on safer transportation.
-\- Created login, dashboard, route logging, and incident-related interface concepts.
-\- Focused on intuitive navigation and user-centered design.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Heerthana23/Heerthana23/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+</p>
 
-\*\*Tool:\*\* Figma
+---
 
-\---
+## 🏆 Activities
 
-\### 🎟️ PVR — Movie Ticket Booking Prototype
+- Editor – Horizon First Aid Club (2024–2025)
+- Member – AIESEC, Horizon Campus (2026)
+- Participant – DESIGNATHON / CODEFEST UI/UX (2026)
 
-\- Designed interactive screens for a movie ticket booking experience.
-\- Planned user journeys and improved interface consistency.
+---
 
-\*\*Tool:\*\* Figma
-
-\---
-
-\### 🏦 Bank Customer Management System
-
-\- Developed a console-based banking application using Object-Oriented Programming.
-\- Applied encapsulation, inheritance, polymorphism, and abstraction.
-\- Implemented account operations, input validation, and exception handling.
-
-\*\*Technologies:\*\* Python, Object-Oriented Programming
-
-\---
-
-\### 🌍 Explore Sri Lanka — Tourism Website
-
-\- Developed a responsive tourism website featuring destinations, food, and cultural attractions.
-\- Built user-friendly layouts using HTML, CSS, and JavaScript.
-
-\*\*Technologies:\*\* HTML, CSS, JavaScript
-
-\*\*[View Live Website](https://my-project-psi-drab-34.vercel.app/)\*\*
-
-\---
-
-\### 🌧️ RainShield — IoT-Based Smart System
-
-\- Worked with sensors and wireless sensor network concepts.
-\- Used Arduino, Bluetooth communication, and a servo motor.
-\- Explored sensor-based monitoring and automated responses.
-
-\*\*Technologies:\*\* Arduino, Sensors, Bluetooth Communication, IoT
-
-\---
-
-\## 🎓 Education
-
-\*\*Horizon Campus, Malabe, Sri Lanka\*\*
-
-Bachelor of Information Technology (Hons)  
-Specialization: Networking and Mobile Computing  
-November 2023 – March 2028
-
-\*\*Relevant Coursework:\*\* Data Structures, Algorithms, Databases, Computer Systems, Machine Learning.
-
-\---
-
-\## 🌟 Leadership & Activities
-
-\- \*\*Horizon Campus First Aid Club — Editor\*\* (2024–2025)
-\- \*\*AIESEC–Horizon Campus — Member\*\* (2026)
-\- \*\*DESIGNATHON / CODEFEST — UI/UX Design Participant\*\* (2026)
-
-Collaborated on student initiatives, team-based design challenges, and interactive Figma prototypes.
-
-\---
-
-\## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Heerthana23&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Heerthana23\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub stats"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Heerthana23&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Heerthana23\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most-used languages"/>
-\</p>
-
-\---
-
-\## 🐍 Contribution Snake
-
-\<p align="center">
-&#x20; \<picture>
-&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Heerthana23/Heerthana23/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Heerthana23/Heerthana23/output/github-contribution-grid-snake-dark.svg)" />
-&#x20;   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Heerthana23/Heerthana23/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Heerthana23/Heerthana23/output/github-contribution-grid-snake.svg)" />
-&#x20;   \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/Heerthana23/Heerthana23/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Heerthana23/Heerthana23/output/github-contribution-grid-snake.svg)" />
-&#x20; \</picture>
-\</p>
-
-\---
-
-\## 🤝 Let's Connect
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Heerthana23](https://github.com/Heerthana23)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/heerthana-udayakumar/](https://www.linkedin.com/in/heerthana-udayakumar/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://my-portfolio-six-orcin-70.vercel.app/](https://my-portfolio-six-orcin-70.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge\&logo=vercel)" alt="Portfolio"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; 💜 Thanks for visiting my profile!
-&#x20; \<br/>
-&#x20; \<i>Learning, building, and turning ideas into reality.\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=8B5CF6\&height=120\&section=footer)" alt="Purple profile footer"/>
-\</p>
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/heerthana-udayakumar/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://my-portfolio-six-orcin-70.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=vercel" />
+  </a>
+  <a href="https://github.com/Heerthana23">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Keep learning and keep building!
+</p>
